@@ -1,0 +1,6 @@
+file,system,model,k,avg_HR_%,avg_CSR,avg_faithfulness,avg_rouge_l
+system_a_claude,A,claude,-,61.13,0.3887,0.0,0.0814
+system_b_claude_k5,B,claude,5,15.62,0.8438,0.0,0.0792
+system_c_claude_k5,C,claude,5,14.6,0.8215,0.0,0.0913
+system_d_claude_k5,D,claude,5,0.1,0.0132,0.0102,0.0195
+system_e_claude_k5,E,claude,5,0.0,0.0,0.0,0.0175

@@ -1,0 +1,44 @@
+HalluRAG — Demo & Run Commands
+================================
+
+STREAMLIT DEMO (recommended)
+  streamlit run app.py --server.port 8501
+  Open browser: http://localhost:8501
+
+QUICK PIPELINE CHECK
+  python check_phases.py
+
+FINAL ANALYSIS SUMMARY
+  python final_analysis.py
+
+STATISTICAL TESTS
+  python show_stats.py
+
+RE-RUN FULL PIPELINE (in order)
+  Step 1 — Dataset:       python scripts/add_subsets.py
+  Step 2 — FAISS index:   python retrieval/build_index.py
+  Step 3 — All 5 systems: python systems/run_all_systems_v2.py
+  Step 4 — Detection:     python detection/run_detection_v2.py
+  Step 5 — Experiments:   python experiments/run_all_experiments.py
+  Step 6 — Final:         python final_analysis.py
+
+INDIVIDUAL SYSTEMS (run from hallu_rag/ root)
+  python systems/system_a_baseline.py        # Baseline LLM, no retrieval
+  python systems/system_b_standard_rag.py    # Standard RAG k=1,3,5,10
+  python systems/system_c_constrained.py     # RAG + constrained prompt
+  python systems/system_d_advanced_rag.py    # Query rewrite + CrossEncoder
+  python systems/system_e_full_pipeline.py   # Full pipeline [NOVEL]
+
+SETUP (first time)
+  python -m venv venv
+  venv\Scripts\activate          # Windows
+  pip install -r requirements.txt
+  python test_setup.py           # Verify environment
+  # Add GROQ_API_KEY to .env file
+
+OUTPUT LOCATIONS
+  results/raw_v2/      — Raw LLM answers (5 system files)
+  results/scored_v2/   — Scored with HR, CSR, faithfulness
+  results/figures/     — 8 experiment figures (.png)
+  results/summary_v2.csv         — Aggregated metrics
+  results/statistical_tests.json — Cohen's h effect sizes

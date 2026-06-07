@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Environment variables (secret API keys)
+.env
+
+# Python caching and build directories
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mlflow/
+mlruns/
+
+# Logs
+*.log
+detection_log.txt
+detection_error.log
+detection_output.log
+rerun_de_output.txt
+test_err.log
+test_out.log
+
+# Streamlit local runtime state
+.streamlit/runtime/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

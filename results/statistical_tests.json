@@ -1,0 +1,44 @@
+{
+  "A_vs_B": {
+    "HR_system1": 61.13,
+    "HR_system2": 15.62,
+    "cohens_h": 0.9827,
+    "effect_size": "large",
+    "HR_reduction": 45.51
+  },
+  "B_vs_C": {
+    "HR_system1": 15.62,
+    "HR_system2": 14.6,
+    "cohens_h": 0.0285,
+    "effect_size": "small",
+    "HR_reduction": 1.02
+  },
+  "C_vs_D": {
+    "HR_system1": 14.6,
+    "HR_system2": 0.1,
+    "cohens_h": 0.7209,
+    "effect_size": "large",
+    "HR_reduction": 14.5
+  },
+  "D_vs_E": {
+    "HR_system1": 0.1,
+    "HR_system2": 0.0,
+    "cohens_h": 0.0633,
+    "effect_size": "small",
+    "HR_reduction": 0.1
+  },
+  "B_vs_D": {
+    "HR_system1": 15.62,
+    "HR_system2": 0.1,
+    "cohens_h": 0.7494,
+    "effect_size": "large",
+    "HR_reduction": 15.52
+  },
+  "C_vs_E": {
+    "HR_system1": 14.6,
+    "HR_system2": 0.0,
+    "cohens_h": 0.7841,
+    "effect_size": "large",
+    "HR_reduction": 14.6
+  }
+}
